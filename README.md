@@ -12,8 +12,16 @@ Applied Petrophysics with Python — workshop materials and example notebooks.
 
 **1) Clone the repository**
 
-First, clone this repository to your local machine:
+First, clone this repository to your local machine using VS Code:
 
+1. Open VS Code
+2. Press `Ctrl+Shift+P` (or `Cmd+Shift+P` on Mac) to open the Command Palette
+3. Type `Git: Clone` and select it
+4. Paste the repository URL: `https://github.com/imranfadhil/quick-pp_training.git`
+5. Choose a folder location where you want to clone the repository
+6. When prompted, click "Open" to open the cloned repository in VS Code
+
+Alternatively, you can use the command line:
 ```
 git clone https://github.com/imranfadhil/quick-pp_training.git
 cd quick-pp_training
@@ -21,7 +29,13 @@ cd quick-pp_training
 
 **2) Create a Python environment**
 
-This project uses the `uv` Python helper for creating and managing virtual environments. The steps below are tailored for Windows `cmd.exe`.
+This project uses the `uv` Python helper for creating and managing virtual environments. 
+
+First, open a terminal in VS Code:
+1. Press `Ctrl+` ` (backtick) or go to **Terminal > New Terminal**
+2. Ensure you're using Command Prompt (cmd). If not, click the dropdown arrow next to the `+` icon and select "Command Prompt"
+
+Then run the following commands in the VS Code terminal:
 
 - Install `uv` (if not already installed):
 
